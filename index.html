@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Portafolio Personal</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <h1>Mi Mundo Personal</h1>
+        <nav>
+            <button onclick="mostrar('inicio')">Inicio</button>
+            <button onclick="mostrar('futbol')">Fútbol</button>
+            <button onclick="mostrar('peliculas')">Películas</button>
+            <button onclick="mostrar('juegos')">Videojuegos</button>
+            <button onclick="mostrar('videos')">Videos</button>
+            <button onclick="mostrar('resumen')">Resumen</button>
+            <button onclick="mostrar('contacto')">Contacto</button>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section id="inicio" class="section-page">
+            <div class="hero">
+                <h2>¡Bienvenido a Mi Mundo!</h2>
+                <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&q=80&w=800" alt="Bienvenida" class="hero-img">
+                <p>Este es mi portafolio personal donde comparto mis pasiones: el fútbol, el cine, los videojuegos y mucho más. Explora las secciones del menú para conocerme mejor.</p>
+            </div>
+        </section>
+
+        <section id="futbol" class="section-page" style="display:none;">
+            <h2>Mi Vida en la Cancha</h2>
+            <div class="gallery">
+                <div class="card"><img src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&fit=crop&q=80&w=400" alt="Delantero"><p><strong>Rol:</strong> Delantero</p></div>
+                <div class="card"><img src="https://pbs.twimg.com/media/FFf59AsXoAQ82YN.jpg" alt="Portero"><p><strong>Rol:</strong> Portero</p></div>
+            </div>
+        </section>
+
+        <section id="peliculas" class="section-page" style="display:none;">
+            <h2>Mis Películas y Series</h2>
+            <div class="poster-gallery">
+                <div class="poster-card"><img src="https://pics.filmaffinity.com/la_casa_de_papel-844739080-large.jpg" alt="La Casa de Papel"><p>La Casa de Papel</p></div>
+                <div class="poster-card"><img src="https://m.media-amazon.com/images/M/MV5BMTM3MTEzNjgxM15BMl5BanBnXkFtZTcwMTQyNTA5Ng@@._V1_FMjpg_UX1000_.jpg" alt="Apocalipsis Zombie"><p>Apocalipsis Zombie</p></div>
+                <div class="poster-card"><img src="https://m.media-amazon.com/images/M/MV5BNjRlNjNlY2YtYzQxNS00ZTUzLTkwMTQtMjM0YjZlOWQwZmFkXkEyXkFqcGc@._V1_.jpg" alt="Arrow"><p>Arrow</p></div>
+            </div>
+        </section>
+
+        <section id="juegos" class="section-page" style="display:none;">
+            <h2>Mis Videojuegos</h2>
+            <div class="gallery">
+                <div class="card"><img src="https://preview.redd.it/cod-call-of-duty-mobile-is-officially-5-years-old-today-how-v0-zlg7bbp362sd1.jpeg?width=640&crop=smart&auto=webp&s=22ea81c3a79d566ed6c940451e2f77f5ccc85b36" alt="COD"><p>Call of Duty</p></div>
+                <div class="card"><img src="https://cdn-bgp.bluestacks.com/BGP/latam/gametiles_com.dts.freefireth.jpg" alt="Free Fire"><p>Free Fire</p></div>
+                <div class="card"><img src="https://phantom-marca-mx.unidadeditorial.es/b6728e2232f92786a7f6d50c50a7e36d/resize/828/f/jpg/mx/assets/multimedia/imagenes/2024/02/05/17070878111134.jpg" alt="GTA V"><p>GTA V</p></div>
+            </div>
+        </section>
+
+        <section id="videos" class="section-page" style="display:none;">
+            <h2>Tráilers Destacados</h2>
+            <div class="video-container">
+                <h3>Fútbol</h3><iframe src="https://www.youtube.com/embed/nZS6a64zPH4" allowfullscreen></iframe>
+                <h3>Películas</h3><iframe src="https://www.youtube.com/embed/CBUVh816ebk" allowfullscreen></iframe>
+                <h3>Videojuegos</h3><iframe src="https://www.youtube.com/embed/oq2Rz2I11l0" allowfullscreen></iframe>
+            </div>
+        </section>
+
+        <section id="resumen" class="section-page" style="display:none;">
+            <h2>Tabla Resumen</h2>
+            <table>
+                <thead><tr><th>Categoría</th><th>Detalle</th></tr></thead>
+                <tbody>
+                    <tr><td>Deporte</td><td>Fútbol (Delantero y Portero)</td></tr>
+                    <tr><td>Cine/Series</td><td>La Casa de Papel, Apocalipsis Zombie, Arrow</td></tr>
+                    <tr><td>Videojuegos</td><td>Call of Duty, Free Fire, GTA V</td></tr>
+                    <tr><td>Multimedia</td><td>Tráilers destacados</td></tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="contacto" class="section-page" style="display:none;">
+            <h2>Contáctame</h2>
+            <form class="contact-form">
+                <div class="form-group">
+                    <label for="name">Nombre</label>
+                    <input type="text" id="name" placeholder="Tu nombre completo" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Correo</label>
+                    <input type="email" id="email" placeholder="ejemplo@correo.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Mensaje</label>
+                    <textarea id="message" rows="4" placeholder="Cuéntame qué te interesa..."></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Enviar Mensaje</button>
+            </form>
+        </section>
+    </main>
+
+    <footer><p>© 2026 Mi Portafolio Personal</p></footer>
+
+    <script>
+        function mostrar(id) {
+            document.querySelectorAll('.section-page').forEach(sec => sec.style.display = 'none');
+            document.getElementById(id).style.display = 'block';
+        }
+    </script>
+</body>
+</html>
